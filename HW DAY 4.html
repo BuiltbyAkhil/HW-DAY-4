@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Game Result Generator</title>
+</head>
+<body>
+
+  <h1>Game Result Generator</h1>
+  <p>Open the console to see the results!</p>
+
+  <script>
+    
+    const mysteryLevel = Math.floor(Math.random() * 50) + 1;
+    console.log("Mystery Level:", mysteryLevel);
+
+    
+    let userInput = prompt("Enter your score (between 1 and 50):");  
+    let userScore = Number(userInput); 
+
+    
+    const difference = Math.abs(mysteryLevel - userScore);
+    console.log("Absolute difference between mystery level and your score:", difference);
+
+    
+    const sqrtScore = Math.sqrt(userScore);
+    console.log("Square root of your score:", sqrtScore);
+
+    
+    console.log("Value of Pi:", Math.PI);
+
+    
+    const multiplied = "20" * 5;
+    console.log('"20" * 5 =', multiplied);
+
+    
+    const maxVal = Math.max(10, 20, mysteryLevel);
+    const minVal = Math.min(10, 20, mysteryLevel);
+    console.log("Max value among 10, 20, and mystery level:", maxVal);
+    console.log("Min value among 10, 20, and mystery level:", minVal);
+  </script>
+
+</body>
+</html>
